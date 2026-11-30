@@ -8,7 +8,6 @@
                     <li><router-link to="/promocoes">Promoções</router-link></li>
                     <li><router-link to="/cardapio">Cardápio</router-link></li>
                     <li><router-link to="/unidades">Unidades</router-link></li>
-                    <li><router-link to="/contato">Contato</router-link></li>
                     <li><router-link to="/carrinho">Carrinho</router-link></li>
                 </ul>
             </nav>
@@ -16,32 +15,59 @@
 </template>
 
 <style scoped>
+.header {
+  background-color: #FFFCF7;
+  width: 100%;
+}
 
-header {
+.header-conteudo {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 50px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 40px 30px;
-  
-  background-color: #FCE9E9;
-  color: rgb(57, 33, 46);
 }
-nav ul {
+
+.logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  list-style: none;
-  font-size: 13px;
-}
-nav a {
-  color: rgb(57, 33, 46);
+  gap: 10px;
+
   text-decoration: none;
-  font-weight: bold;
+  color: #562C3B;
+  font-family: Georgia, serif;
+  font-size: 24px;
 }
-nav a:hover {
-  color: #efd9d9;
+
+.logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
 }
-nav a.router-link-active {
-  text-decoration: underline;
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
 }
+
+.menu a {
+  text-decoration: none;
+  color: #562C3B;
+  font-size: 12px;
+}
+
+.menu .link-carrinho {
+  background-color: #F9DCE5;
+  border-radius: 20px;
+  padding: 12px 40px;
+  color: #562C3B;
+}
+
+.menu a:hover {
+  opacity: 0.75;
+}
+
 </style>
