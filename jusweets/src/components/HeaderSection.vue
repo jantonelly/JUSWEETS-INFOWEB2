@@ -2,7 +2,7 @@
     <header>
         <div class="conteudo_header">
             <router-link to="/" class="logo">
-                <img src="" alt="Logo JuSweets">
+                <img src="../assets/css/Imagens/Inicio/Logo.png" alt="Logo JuSweets">
                 <h1>JuSweets</h1>
             </router-link>
             <nav>
@@ -11,7 +11,7 @@
                     <li><router-link to="/promocoes">Promoções</router-link></li>
                     <li><router-link to="/cardapio">Cardápio</router-link></li>
                     <li><router-link to="/unidades">Unidades</router-link></li>
-                    <li><router-link to="/carrinho" class="link-carrinho">Carrinho</router-link></li>
+                    <li><router-link to="/carrinho" class="link-carrinho">Carrinho</routerS-link></li>
                 </ul>
             </nav>
         </div>
@@ -66,6 +66,6 @@ header{
     color: #562C3B;
 }
 .menu a:hover{
-    opacity: 0.75;
+    color:#562C3B;
 }
 </style>
