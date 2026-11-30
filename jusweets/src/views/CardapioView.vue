@@ -1,1 +1,3 @@
-<template></template>
+<template>
+    <h1>Cardápio</h1>
+</template>
