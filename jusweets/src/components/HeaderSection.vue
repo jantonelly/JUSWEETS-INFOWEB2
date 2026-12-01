@@ -11,7 +11,7 @@
                     <li><router-link to="/promocoes">Promoções</router-link></li>
                     <li><router-link to="/cardapio">Cardápio</router-link></li>
                     <li><router-link to="/unidades">Unidades</router-link></li>
-                    <li><router-link to="/carrinho" class="link-carrinho">Carrinho</routerS-link></li>
+                    <li><router-link to="/carrinho" class="link-carrinho">Carrinho</router-link></li>
                 </ul>
             </nav>
         </div>
