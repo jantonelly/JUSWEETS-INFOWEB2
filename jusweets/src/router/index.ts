@@ -4,6 +4,9 @@ import PromocoesView from '@/views/PromocoesView.vue'
 import CardapioView from '@/views/CardapioView.vue'
 import UnidadesView from '@/views/UnidadesView.vue'
 import CarrinhoView from '@/views/CarrinhoView.vue'
+import BolosView from '@/views/BolosView.vue'
+import DocinhosView from '@/views/DocinhosView.vue'
+import CupcakesView from '@/views/CupcakesView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -33,6 +36,18 @@ const router = createRouter({
       name: 'carrinho',
       component: CarrinhoView
     },
+    {
+    path: '/bolos',
+    component: BolosView
+    },
+    {
+        path: '/docinhos',
+        component: DocinhosView
+    },
+    {
+        path: '/cupcakes',
+        component: CupcakesView
+    }
   ],
 })
 

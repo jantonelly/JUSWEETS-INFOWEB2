@@ -2,7 +2,7 @@
     <header>
         <div class="conteudo_header">
             <router-link to="/" class="logo">
-                <img src="" alt="Logo JuSweets">
+                <img src="../assets/css/Imagens/Inicio/Logo.png" alt="Logo JuSweets">
                 <h1>JuSweets</h1>
             </router-link>
             <nav>
@@ -29,7 +29,7 @@ header{
     padding: 15px 50px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    /* justify-content: space-between; */
 }
 .logo{
     display: flex;
@@ -43,14 +43,13 @@ header{
 .logo img{
     width: 45px;
     height: 45px;
-    object-fit: contain;
+    /* object-fit: contain; */
 }
 .menu{
     display: flex;
     align-items: center;
     gap: 30px;
-
-    list-style: none;
+    list-style-type: none;
     margin: 0;
     padding: 0;
 }
@@ -66,6 +65,6 @@ header{
     color: #562C3B;
 }
 .menu a:hover{
-    opacity: 0.75;
+    color: #562C3B;
 }
 </style>
