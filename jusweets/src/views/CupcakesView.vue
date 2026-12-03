@@ -70,6 +70,7 @@ const produtos = [
         </div>
     </section>
 </template>
+
 <style scoped>
 .opcoes_cupcakes{
     background-color: #FBE9FC;

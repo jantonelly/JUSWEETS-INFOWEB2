@@ -49,4 +49,8 @@ import cupcakes from '@/assets/css/Imagens/Inicio/Cupcakes.jpeg'
     font-weight: normal;
     padding: 35px;
 }
+.categoria:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(150, 50, 100, 0.20);
+}
 </style>

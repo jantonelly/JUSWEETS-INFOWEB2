@@ -25,15 +25,15 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
                 <p>Nossos produtos são feitos de maneira artesanal, com ingredientes nobres e de qualidade. Sinta o sabor único de nossas delícias.</p>
             </div>
         </div>
-    </section>
-    <section class="opcoes_cardapio">
+        </section>
+<section class="opcoes_cardapio">
         <div class="categoria">
             <img :src="docinhos" alt="">
             <h2>Docinhos</h2>
         </div>
         <div class="categoria">
             <img :src="bolo" alt="">
-            <h2>Bolod</h2>
+            <h2>Bolos</h2>
         </div>
         <div class="categoria">
             <img :src="cupcakes" alt="">
@@ -51,7 +51,7 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
     </section>
 </template>
 
-<script setup>
+<style scoped>
 .cardapio{
     background-color: #F8DCE5;
     display: flex;
@@ -115,7 +115,7 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
 .texto_macarons{
     padding: 50px;
 }
-texto_macarons h2{
+.texto_macarons h2{
     color: #60354B;
     font-size: 42px;
     font-weight: normal;
@@ -136,7 +136,7 @@ texto_macarons h2{
     width: 33.33%;
     background-color: #CC5680;
     border-radius: 28px;
-    // overflow: hidden;
+    overflow: hidden;
     text-align: center;
 }
 .categoria img{
@@ -185,4 +185,5 @@ texto_macarons h2{
     object-fit: cover;
     border-radius: 28px;
 }
-</script>
+
+</style>

@@ -37,8 +37,8 @@ const router = createRouter({
       component: CarrinhoView
     },
     {
-    path: '/bolos',
-    component: BolosView
+        path: '/bolos',
+        component: BolosView
     },
     {
         path: '/docinhos',
