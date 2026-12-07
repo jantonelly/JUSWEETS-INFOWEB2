@@ -29,7 +29,7 @@ header{
     padding: 15px 50px;
     display: flex;
     align-items: center;
-    /* justify-content: space-between; */
+    justify-content: space-between;
 }
 .logo{
     display: flex;

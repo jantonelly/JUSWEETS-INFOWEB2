@@ -28,16 +28,23 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
         </section>
 <section class="opcoes_cardapio">
         <div class="categoria">
-            <img :src="docinhos" alt="">
-            <h2>Docinhos</h2>
+            <router-link to="/docinhos" class="categoria">
+                <img :src="docinhos" alt="">
+                <h2>Docinhos</h2>
+            </router-link>
+                
         </div>
         <div class="categoria">
-            <img :src="bolo" alt="">
-            <h2>Bolos</h2>
+            <router-link to="/bolos" class="categoria"> 
+                <img :src="bolo" alt="">
+                <h2>Bolos</h2>
+            </router-link>
         </div>
         <div class="categoria">
-            <img :src="cupcakes" alt="">
-            <h2>Cupcakes</h2>
+            <router-link to="/cupcakes" class="categoria">
+                <img :src="cupcakes" alt="">
+                <h2>Cupcakes</h2>
+            </router-link>
         </div>
     </section>
     <section class="promocoes">
@@ -150,6 +157,17 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
     font-size: 36px;
     font-weight: normal;
     padding: 35px;
+}
+.categoria a {
+    text-decoration: none;
+}
+.categoria a h2 {
+    color: white;
+}
+.categoria:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(150, 50, 100, 0.20);
+    transition: 0.3s;
 }
 .promocoes{
     padding: 60px 5%;
