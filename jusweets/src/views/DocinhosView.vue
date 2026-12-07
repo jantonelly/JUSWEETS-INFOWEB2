@@ -56,7 +56,7 @@ const docinhos = [
 
 <style scoped>
 .opcoes_docinhos{
-    background-color: #FBE9FC;
+    background-color: #FFF0B9;
     padding: 50px;
 }
 .opcoes_docinhos h1{

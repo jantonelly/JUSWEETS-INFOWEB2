@@ -56,7 +56,7 @@ const bolos = [
 </template>
 <style scoped>
 .opcoes_bolos{
-    background-color: #FBE9FC;
+    background-color: #FFF0B9;
     padding: 50px;
 }
 .opcoes_bolos h1{

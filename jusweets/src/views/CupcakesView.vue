@@ -73,7 +73,7 @@ const produtos = [
 
 <style scoped>
 .opcoes_cupcakes{
-    background-color: #FBE9FC;
+    background-color: #FFF0B9;
     padding: 50px;
 }
 .opcoes_cupcakes h1{

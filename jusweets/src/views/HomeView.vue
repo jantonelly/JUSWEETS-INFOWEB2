@@ -59,48 +59,46 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
 </template>
 
 <style scoped>
-.cardapio{
+.cardapio {
     background-color: #F8DCE5;
+    height: 667px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 22px;
+    padding: 35px 5.6% 82px;
 }
 .texto_cardapio{
-    width: 45%;
+    width: 48%;
 }
-
 .texto_cardapio h1{
     color: #60354B;
-    font-size: 50px;
+    font-size: 76px;
+    line-height: 1.08;
     font-weight: normal;
-    margin-bottom: 12px;
+    margin-bottom: 20px;
 }
-
 .texto_cardapio p{
     color: #60354B;
-    font-size: 14px;
-    margin-bottom: 18px;
+    font-size: 17px;
+    margin-bottom: 28px;
 }
-
 .texto_cardapio a{
     display: inline-block;
     background-color: #C65B85;
     color: white;
     text-decoration: none;
-    padding: 10px 22px;
-    border-radius: 12px;
-    font-size: 13px;
+    padding: 18px 35px;
+    border-radius: 18px;
+    font-size: 15px;
 }
-
-.imagem_cardapio {
+.imagem_cardapio{
     width: 42%;
-    position: relative;
 }
-
-.imagem_cardapio img {
+.imagem_cardapio img{
     width: 100%;
-    border-radius: 16px;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 22px;
     display: block;
 }
 .caixamacarons{
@@ -163,11 +161,6 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
 }
 .categoria a h2 {
     color: white;
-}
-.categoria:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(150, 50, 100, 0.20);
-    transition: 0.3s;
 }
 .promocoes{
     padding: 60px 5%;
