@@ -26,7 +26,7 @@ const produtos = [
     <section class="promocoes">
         <h1>Promoções</h1>
         <div class="promos">
-            <CardPadrao
+            <CardPromocao
                 v-for="produto in produtos"
                 :key="produto.nome"
                 :nome="produto.nome"
