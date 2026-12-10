@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CardPromocao from '@/components/CardPromocao.vue'
 import cupcake_docinhos_4 from '@/assets/css/Imagens/Promocoes/1 Cupcake + 4 Docinhos.jfif'
 import brownies_2_docinhos_4 from '@/assets/css/Imagens/Promocoes/2 Brownies + 4 Docinhos.jpg'
 import brownies_4 from '@/assets/css/Imagens/Promocoes/4 Brownies.jfif'
@@ -37,20 +38,20 @@ const produtos = [
     </section>
 </template>
 <style scoped>
-.promocoes{
+.promocoes {
     background-color: #CEF0E9;
-    padding: 160px;
+    padding: 80px;
+    min-height: 100vh;
 }
-.promos{
+
+.promos {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
+    gap: 30px;
     background-color: #FFF0B8;
     border-radius: 30px;
-}
-.promos img{
-    width: 44%;
-    height: 356px;
-    object-fit: cover;
-    border-radius: 28px;
+    padding: 40px;
 }
 </style>
