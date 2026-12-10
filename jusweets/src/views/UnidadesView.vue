@@ -19,7 +19,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
         <div class="unidade">
             <img :src="branca" alt="">
             <h2>Ju Sweets Vila Doce - Unidade III</h2>
-            <p>Avenida das Palmeiras, 450 – Tiro</p>
+            <p>Avenida das Palmeiras, 450 – Tirol</p>
         </div>
     </section>
 </template>
@@ -41,7 +41,6 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     overflow: hidden;
     border-radius: 25px;
     background-color: #C65B85;
-
     /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
 }
 
