@@ -8,17 +8,17 @@ import fatias_4 from '@/assets/css/Imagens/Promocoes/4 Fatias.jfif'
 import docinhos_6_bolo from '@/assets/css/Imagens/Promocoes/6 Docinhos + Bolo.jfif'
 import docinhos_25_bolo from '@/assets/css/Imagens/Promocoes/25 Docinhos + Bolo.jfif'
 import docinhos_30_bolo from '@/assets/css/Imagens/Promocoes/30 Docinhos + Bolo.jfif'
-</script>
+
 const produtos = [
-    { nome: '4 Docinhos + Cupcakes', imagem: cupcake_docinhos_4, descricao: x, preco: '100,00' },
-    { nome: '2 Brownies + 4 Docinhos', imagem: brownies_2_docinhos_4, descricao: x, preco: '110,00' },
-    { nome: '4 Brownies', imagem: brownies_4, descricao: x, preco: '120,00' },
-    { nome: '4 Cookies + 4 Brownies', imagem: cookies_4_brownies_4, descricao: x, preco: '130,00' },
-    { nome: '4 Cupcakes', imagem: cupcakes_4, descricao: x, preco: '140,00' },
-    { nome: '4 Fatias', imagem: fatias_4, descricao: x, preco: '150,00' },
-    { nome: '6 Docinhos + Bentô Cake', imagem: docinhos_6_bolo, descricao: x, preco: '160,00' },
-    { nome: '25 Docinhos + Bolo', imagem: docinhos_25_bolo, descricao: x, preco: '170,00' },
-    { nome: '30 Docinhos + Bolo', imagem: docinhos_30_bolo, descricao: x, preco: '180,00' }
+    { nome: '4 Docinhos + Cupcakes', imagem: cupcake_docinhos_4, descricao: 'd', preco: '100,00' },
+    { nome: '2 Brownies + 4 Docinhos', imagem: brownies_2_docinhos_4, descricao: '', preco: '110,00' },
+    { nome: '4 Brownies', imagem: brownies_4, descricao: '', preco: '120,00' },
+    { nome: '4 Cookies + 4 Brownies', imagem: cookies_4_brownies_4, descricao: '', preco: '130,00' },
+    { nome: '4 Cupcakes', imagem: cupcakes_4, descricao: '', preco: '140,00' },
+    { nome: '4 Fatias', imagem: fatias_4, descricao: '', preco: '150,00' },
+    { nome: '6 Docinhos + Bentô Cake', imagem: docinhos_6_bolo, descricao: '', preco: '160,00' },
+    { nome: '25 Docinhos + Bolo', imagem: docinhos_25_bolo, descricao: '', preco: '170,00' },
+    { nome: '30 Docinhos + Bolo', imagem: docinhos_30_bolo, descricao: '', preco: '180,00' }
 ]
 </script>
 <template>
