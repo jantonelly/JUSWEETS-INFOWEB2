@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import rosa from "../assets/css/Imagens/Unidades/Unidade Rosa.png";
-import azul from "../assets/css/Imagens/Unidades/Unidade Azul.png";
-import amarela from "../assets/css/Imagens/Unidades/Unidade Amarela.png"
+import rosa from "../assets/css/Imagens/Unidades/Unidade Rosa.jpg";
+import verde from "../assets/css/Imagens/Unidades/Unidade Verde.jpg";
+import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
 </script>
 
 <template>
@@ -12,12 +12,12 @@ import amarela from "../assets/css/Imagens/Unidades/Unidade Amarela.png"
             <p>Rua das Flores, 125 – Centro</p>
         </div>
         <div class="unidade">
-            <img :src="azul" alt="">
+            <img :src="verde" alt="">
             <h2>Ju Sweets Jardim Encantado - Unidade II</h2>
             <p>Avenida dos Doces, 250 – Jardim Primavera</p>
         </div>
         <div class="unidade">
-            <img :src="amarela" alt="">
+            <img :src="branca" alt="">
             <h2>Ju Sweets Vila Doce - Unidade III</h2>
             <p>Avenida das Palmeiras, 450 – Tiro</p>
         </div>
