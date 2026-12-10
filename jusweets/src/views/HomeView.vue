@@ -26,26 +26,26 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
             </div>
         </div>
         </section>
-<section class="opcoes_cardapio">
-        <div class="categoria">
-            <router-link to="/docinhos" class="categoria">
-                <img :src="docinhos" alt="">
-                <h2>Docinhos</h2>
-            </router-link>
-                
-        </div>
-        <div class="categoria">
-            <router-link to="/bolos" class="categoria"> 
-                <img :src="bolo" alt="">
-                <h2>Bolos</h2>
-            </router-link>
-        </div>
-        <div class="categoria">
-            <router-link to="/cupcakes" class="categoria">
-                <img :src="cupcakes" alt="">
-                <h2>Cupcakes</h2>
-            </router-link>
-        </div>
+    <section class="opcoes_cardapio">
+            <div class="categoria">
+                <router-link to="/docinhos" class="categoria">
+                    <img :src="docinhos" alt="">
+                    <h2>Docinhos</h2>
+                </router-link>
+                    
+            </div>
+            <div class="categoria">
+                <router-link to="/bolos" class="categoria"> 
+                    <img :src="bolo" alt="">
+                    <h2>Bolos</h2>
+                </router-link>
+            </div>
+            <div class="categoria">
+                <router-link to="/cupcakes" class="categoria">
+                    <img :src="cupcakes" alt="">
+                    <h2>Cupcakes</h2>
+                </router-link>
+            </div>
     </section>
     <section class="promocoes">
         <div class="promos">
