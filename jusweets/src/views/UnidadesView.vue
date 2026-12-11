@@ -41,7 +41,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     overflow: hidden;
     border-radius: 25px;
     background-color: #C65B85;
-    /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
 }
 
 .unidade:hover {
