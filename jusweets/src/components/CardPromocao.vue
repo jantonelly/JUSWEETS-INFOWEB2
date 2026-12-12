@@ -20,35 +20,49 @@ defineProps({
         <img v-if="imagem" :src="imagem" alt="">
         <div class="produto_info">
             <h3>{{ nome }}</h3>
-            <p> {{descricao}} </p>
-            <p> R$ {{ preco }}</p>
+            <p>R$ {{preco}} </p>
+            <p>{{ descricao }}</p>
         </div>
     </div>
 </template>
 
 <style scoped>
-.card{
-    width: 200px;
-    background-color: #C05D82;
-    border-radius: 16px;
+.card {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background-color: #FFF0B8;
+    border-radius: 28px;
     overflow: hidden;
 }
-.card img{
-    width: 100%;
-    height: 185px;
+
+.card img {
+    width: 44%;
+    height: 356px;
     object-fit: cover;
     display: block;
 }
-.produto_info{
-    padding: 15px;
-    color: white;
+
+.produto_info {
+    flex: 1;
+    padding: 50px;
+    color: #60354B;
 }
-.produto_info h3{
-    font-size: 18px;
-    margin-bottom: 5px;
+
+.produto_info h2 {
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 18px;
 }
-.produto_info p{
+
+.produto_info h3 {
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.produto_info p {
     font-size: 17px;
-    font-weight: 400;
+    line-height: 1.6;
 }
 </style>

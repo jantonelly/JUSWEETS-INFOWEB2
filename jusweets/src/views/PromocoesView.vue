@@ -11,20 +11,20 @@ import docinhos_25_bolo from '@/assets/css/Imagens/Promocoes/25 Docinhos + Bolo.
 import docinhos_30_bolo from '@/assets/css/Imagens/Promocoes/30 Docinhos + Bolo.jfif'
 
 const produtos = [
-    { nome: '4 Docinhos + Cupcakes', imagem: cupcake_docinhos_4, descricao: '', preco: '100,00' },
-    { nome: '2 Brownies + 4 Docinhos', imagem: brownies_2_docinhos_4, descricao: '', preco: '110,00' },
-    { nome: '4 Brownies', imagem: brownies_4, descricao: '', preco: '120,00' },
-    { nome: '4 Cookies + 4 Brownies', imagem: cookies_4_brownies_4, descricao: '', preco: '130,00' },
-    { nome: '4 Cupcakes', imagem: cupcakes_4, descricao: '', preco: '60,00' },
-    { nome: '4 Fatias', imagem: fatias_4, descricao: '', preco: '32,00' },
-    { nome: '6 Docinhos + Bentô Cake', imagem: docinhos_6_bolo, descricao: '', preco: '160,00' },
-    { nome: '25 Docinhos + Bolo', imagem: docinhos_25_bolo, descricao: '', preco: '220,00' },
-    { nome: '30 Docinhos + Bolo', imagem: docinhos_30_bolo, descricao: '', preco: '250,00' }
+    { nome: '4 Docinhos + Cupcakes', imagem: cupcake_docinhos_4, descricao: 'Uma combinação de quatro docinhos artesanais e um cupcake RedElverty, para alegrar seu momento!', preco: '50,00' },
+    { nome: '2 Brownies + 4 Docinhos', imagem: brownies_2_docinhos_4, descricao: 'Dois brownies deliciosos acompanhados de quatro docinhos artesanais, feitos com material da mais alta qualidade!', preco: '70,00' },
+    { nome: '4 Brownies', imagem: brownies_4, descricao: 'Uma combinação de quatro brownies deliciosos para se deliciar: compartilhe ou aproveite sozinho!', preco: '80,00' },
+    { nome: '4 Cookies + 4 Brownies', imagem: cookies_4_brownies_4, descricao: 'Uma caixa especial com quatro cookies e quatro brownies da JuSweets: para comer com quem você ama.', preco: '130,00' },
+    { nome: '4 Cupcakes', imagem: cupcakes_4, descricao: 'Quatro cupcakes de diferentes sabores para adoçar qualquer ocasião.', preco: '60,00' },
+    { nome: '4 Fatias', imagem: fatias_4, descricao: 'Quatro fatias de bolo para degustar diferentes momentos e sensações.', preco: '90,00' },
+    { nome: '6 Docinhos + Bentô Cake', imagem: docinhos_6_bolo, descricao: 'Um bentô cake JuSweets acompanhado de 6 docinhos artesanais, para aproveitar seu momento!', preco: '160,00' },
+    { nome: '25 Docinhos + Bolo', imagem: docinhos_25_bolo, descricao: 'Uma combinação especial de bolo com vinte e cinco docinhos: perfeito para comemorações.', preco: '220,00' },
+    { nome: '30 Docinhos + Bolo', imagem: docinhos_30_bolo, descricao: 'Um combo de bolo JuSweets acompanhado de trinta docinhos: para luxar no seu aniversário.', preco: '250,00' }
 ]
 </script>
 <template>
     <section class="promocoes">
-        <h1>Promoções</h1>
+        <h1>Promoções da JuSweets!</h1>
         <div class="promos">
             <CardPromocao
                 v-for="produto in produtos"
@@ -44,14 +44,10 @@ const produtos = [
     min-height: 100vh;
 }
 
-.promos {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 40px;
-    background-color: #FFF0B8;
-    border-radius: 30px;
-    padding: 40px;
+.promocoes h1 {
+    color: #60354B;
+    font-size: 52px;
+    font-weight: normal;
+    margin-bottom: 40px;
 }
 </style>
