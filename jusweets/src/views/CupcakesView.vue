@@ -47,7 +47,15 @@ const lembrancinhas = computed(() => {
     font-weight: normal;
     margin-bottom: 40px;
 }
+
 .cupcakes{
+    margin-bottom: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+}
+.lembrancinhas {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;

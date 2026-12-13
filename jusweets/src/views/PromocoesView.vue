@@ -28,11 +28,15 @@ const promocoes = computed(() => {
     padding: 80px;
     min-height: 100vh;
 }
-
 .promocoes h1 {
     color: #60354B;
     font-size: 52px;
     font-weight: normal;
     margin-bottom: 40px;
+}
+.promos {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
 }
 </style>
