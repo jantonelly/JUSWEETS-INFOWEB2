@@ -1,10 +1,10 @@
 <script setup>
 import { computed } from 'vue'
 import CardPromocao from '@/components/CardPromocao.vue'
-import { useProdutosStore } from '@/stores/produtos'
-const produtosStore = useProdutosStore()
+import { usePromocoesStore } from '@/stores/promocoes'
+const promocoesStore = usePromocoesStore()
 const promocoes = computed(() => {
-    return produtosStore.listarProdutos('promocoes')
+    return promocoesStore.listarPromocoes()
 })
 </script>
 <template>

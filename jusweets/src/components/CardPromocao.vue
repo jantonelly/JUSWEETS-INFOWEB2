@@ -30,7 +30,7 @@ function adicionar(){
     <div class="card">
         <img v-if="imagem" :src="imagem" alt="">
         <div class="produto_info">
-            <div class="produto_cabeçalho">
+            <div class="produto_cabecalho">
                 <h3>{{ nome }}</h3>
                 <button class="botao_adicionar" @click="adicionar"> + </button>
             </div>

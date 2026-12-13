@@ -69,7 +69,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
 .unidade p {
     color: #FFFFFF;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 5;
+    font-size: 15px;
     text-align: center;
     padding: 5px 15px 22px;
     margin: 0;
