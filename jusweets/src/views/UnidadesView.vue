@@ -32,7 +32,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     gap: 60px;
     width: 100%;
     padding: 60px 30px;
-    background-color: #FBE9FC;
+    background-color: #FCEAFF;
 }
 
 .unidade {
@@ -40,7 +40,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     flex-direction: column;
     overflow: hidden;
     border-radius: 25px;
-    background-color: #C65B85;
+    background-color: #C05D82;
     transition: transform 0.3s ease, box-shadow 0.3s ease; 
 }
 

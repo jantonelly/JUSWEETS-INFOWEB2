@@ -37,16 +37,19 @@ const router = createRouter({
       component: CarrinhoView
     },
     {
-        path: '/bolos',
-        component: BolosView
+      path: '/bolos',
+      name: 'bolos',
+      component: BolosView
     },
     {
-        path: '/docinhos',
-        component: DocinhosView
+      path: '/docinhos',
+      name: 'docinhos',
+      component: DocinhosView
     },
     {
-        path: '/cupcakes',
-        component: CupcakesView
+      path: '/cupcakes',
+      name: 'cupcakes',
+      component: CupcakesView
     }
   ],
 })

@@ -41,24 +41,25 @@ const lembrancinhas = computed(() => {
     padding: 50px;
 }
 .opcoes_cupcakes h1{
-    color: #60354B;
+    color: #562C3B;
     text-align: center;
     font-size: 36px;
     font-weight: normal;
     margin-bottom: 40px;
 }
 
-.cupcakes{
+.cupcakes, .lembrancinhas{
     margin-bottom: 40px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 35px;
 }
-.lembrancinhas {
+/* .lembrancinhas {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 35px;
-}
+} */
+ /* YAS PFVR LEMBRA DE TESTAR E CORRIGIR ISSO!!! */
 </style>

@@ -71,20 +71,20 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
     width: 48%;
 }
 .texto_cardapio h1{
-    color: #60354B;
+    color: #562C3B;
     font-size: 76px;
     line-height: 1.08;
     font-weight: normal;
     margin-bottom: 20px;
 }
 .texto_cardapio p{
-    color: #60354B;
+    color: #562C3B;
     font-size: 17px;
     margin-bottom: 28px;
 }
 .texto_cardapio a{
     display: inline-block;
-    background-color: #C65B85;
+    background-color: #C05D82;
     color: white;
     text-decoration: none;
     padding: 18px 35px;
@@ -108,7 +108,7 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
 .macarons{
     display: flex;
     align-items: center;
-    background-color: #FFF0B8;
+    background-color: #FFF0B9;
     border-radius: 30px;
 }
 .macarons img{
@@ -121,17 +121,17 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
     padding: 50px;
 }
 .texto_macarons h2{
-    color: #60354B;
+    color: #562C3B;
     font-size: 42px;
     font-weight: normal;
     margin-bottom: 15px;
 }
 .texto_macarons p{
-    color: #60354B;
+    color: #562C3B;
     font-size: 16px;
 }
 .opcoes_cardapio{
-    background-color: #FBE9FC;
+    background-color: #FCEAFF;
     display: flex;
     justify-content: space-between;
     padding: 60px 5%;
@@ -139,7 +139,7 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
 }
 .categoria{
     width: 33.33%;
-    background-color: #CC5680;
+    background-color: #C05D82;
     border-radius: 28px;
     overflow: hidden;
     text-align: center;
@@ -168,7 +168,7 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
 .promos{
     display: flex;
     align-items: center;
-    background-color: #FFF0B8;
+    background-color: #FFF0B9;
     border-radius: 28px;
 }
 .texto_promo{
@@ -176,14 +176,14 @@ import macarons from '@/assets/css/Imagens/Inicio/Macarons.png'
     padding: 50px;
 }
 .texto_promo h2{
-    color: #60354B;
+    color: #562C3B;
     font-size: 42px;
     font-weight: normal;
     margin-bottom: 28px;
 }
 .texto_promo a{
     display: inline-block;
-    background-color: #CC5680;
+    background-color: #C05D82;
     color: white;
     text-decoration: none;
     padding: 18px 32px;

@@ -29,7 +29,7 @@ const promocoes = computed(() => {
     min-height: 100vh;
 }
 .promocoes h1 {
-    color: #60354B;
+    color: #562C3B;
     font-size: 52px;
     font-weight: normal;
     margin-bottom: 40px;

@@ -22,7 +22,7 @@ import cupcakes from '@/assets/css/Imagens/Inicio/Cupcakes.jpeg'
 
 <style scoped>
 .categorias{
-    background-color: #FBE9FC;
+    background-color: #FCEAFF;
     display: flex;
     justify-content: space-between;
     padding: 70px 5%;
@@ -31,7 +31,7 @@ import cupcakes from '@/assets/css/Imagens/Inicio/Cupcakes.jpeg'
 }
 .categoria{
     width: 33.33%;
-    background-color: #CC5680;
+    background-color: #C05D82;
     border-radius: 28px;
     overflow: hidden;
     text-align: center;

@@ -72,7 +72,7 @@ function formatarPreco(valor) {
 .pagina_carrinho{
     width: 100%;
     min-height: 600px;
-    background-color: #FFF4D9;
+    background-color: #FFF0B9;
     padding: 60px 8%;
 }
 .conteudo_carrinho{
@@ -80,12 +80,12 @@ function formatarPreco(valor) {
     margin: auto;
 }
 h1{
-    color: #60354B;
+    color: #562C3B;
     font-size: 36px;
     margin-bottom: 10px;
 }
 .subtitulo{
-    color: #60354B;
+    color: #562C3B;
     margin-bottom: 40px;
 }
 .area_carrinho{
@@ -100,11 +100,11 @@ h1{
     display: flex;
     align-items: center;
     gap: 20px;
-    background-color: #F3B2DE;
+    background-color: #F9DCE5;
     padding: 20px;
     border-radius: 16px;
     margin-bottom: 20px;
-    color: #60354B;
+    color: #C05D82;
 }
 .produto_carrinho img{
     width: 110px;
@@ -136,7 +136,7 @@ h1{
     height: 28px;
     border: none;
     border-radius: 50%;
-    background-color: #60354B;
+    background-color: #C05D82;
     color: white;
     font-size: 18px;
     cursor: pointer;
@@ -148,14 +148,14 @@ h1{
 .remover_produto{
     border: none;
     background: none;
-    color: #60354B;
+    color: #C05D82;
     text-decoration: underline;
     cursor: pointer;
 }
 .resumo_pedido{
     flex: 1;
-    background-color: #F3B2DE;
-    color: #60354B;
+    background-color: #F9DCE5;
+    color: #C05D82;
     padding: 25px;
     border-radius: 16px;
 }
@@ -169,16 +169,16 @@ h1{
     margin-bottom: 18px;
 }
 .linha_total{
-    border-top: 1px solid #60354B;
+    border-top: 1px solid #C05D82;
     padding-top: 18px;
     font-size: 19px;
 }
 .carrinho_vazio{
     text-align: center;
     padding: 70px 20px;
-    background-color: #F3B2DE;
+    background-color: #F9DCE5;
     border-radius: 16px;
-    color: #60354B;
+    color: #C05D82;
 }
 .carrinho_vazio h2{
     margin-bottom: 15px;
@@ -188,7 +188,7 @@ h1{
 }
 .carrinho_vazio a{
     display: inline-block;
-    background-color: #60354B;
+    background-color: #C05D82;
     color: white;
     text-decoration: none;
     padding: 12px 25px;

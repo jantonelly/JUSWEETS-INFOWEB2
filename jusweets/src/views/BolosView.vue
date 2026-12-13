@@ -27,7 +27,7 @@ const bolos = computed(() => {
     padding: 50px;
 }
 .opcoes_bolos h1{
-    color: #60354B;
+    color: #562C3B;
     text-align: center;
     font-size: 36px;
     font-weight: normal;
