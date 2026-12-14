@@ -27,18 +27,12 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
 
 <style scoped>
 .unidades {
-    /* display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 60px;
-    width: 100%;
-    padding: 60px 30px;
-    background-color: #FCEAFF;
-    height: 900px; */
     background-color: #FCEAFF;
     display: flex;
-    justify-content: space-between;
-    padding: 70px 5%;
-    gap: 65px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 70px 30px;
+    gap: 40px;
     min-height: 650px;
 }
 
@@ -48,6 +42,8 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     overflow: hidden;
     border-radius: 25px;
     background-color: #C05D82;
+    width: 350px;
+    flex: 0 0 350px;
 }
 
 .unidade:hover {
@@ -57,7 +53,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
 
 .unidade img {
     width: 100%;
-    height: 560px;
+    height: 400px;
     object-fit: cover;
     display: block;
 }
@@ -68,7 +64,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     font-size: 25px;
     font-weight: normal;
     text-align: center;
-    padding: 20px 15px 5px;
+    padding: 15px 10px 5px;
     margin: 0;
 }
 
@@ -77,7 +73,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
     text-align: center;
-    padding: 5px 15px 22px;
+    padding: 5px 10px 20px;
     margin: 0;
 }
 
