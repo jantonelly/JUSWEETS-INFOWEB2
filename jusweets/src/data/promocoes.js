@@ -14,35 +14,35 @@ export const promocoesIniciais = [
         nome: '4 Docinhos + Cupcakes',
         imagem: cupcake_docinhos_4,
         descricao: 'Uma combinação de quatro docinhos artesanais e um cupcake RedElverty, para alegrar seu momento!',
-        preco: '50,00'
+        preco: '30,00'
     },
     {
         id: 2,
         nome: '2 Brownies + 4 Docinhos',
         imagem: brownies_2_docinhos_4,
         descricao: 'Dois brownies deliciosos acompanhados de quatro docinhos artesanais, feitos com material da mais alta qualidade!',
-        preco: '70,00'
+        preco: '50,00'
     },
     {
         id: 3,
         nome: '4 Brownies',
         imagem: brownies_4,
         descricao: 'Uma combinação de quatro brownies maravilhosos para se deliciar: compartilhe ou aproveite sozinho!',
-        preco: '80,00'
+        preco: '60,00'
     },
     {
         id: 4,
         nome: '4 Cookies + 4 Brownies',
         imagem: cookies_4_brownies_4,
         descricao: 'Uma caixa especial com quatro cookies e quatro brownies da JuSweets: para comer com quem você ama.',
-        preco: '130,00'
+        preco: '110,00'
     },
     {
         id: 5,
         nome: '4 Cupcakes',
         imagem: cupcakes_4,
         descricao: 'Quatro cupcakes de diferentes sabores para adoçar qualquer ocasião.',
-        preco: '60,00'
+        preco: '45,00'
     },
     {
         id: 6,
