@@ -31,6 +31,7 @@ const promocoes = computed(() => {
 .promocoes h1 {
     color: #562C3B;
     font-size: 52px;
+    text-align: center;
     font-weight: normal;
     margin-bottom: 40px;
 }
