@@ -27,12 +27,19 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
 
 <style scoped>
 .unidades {
-    display: grid;
+    /* display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 60px;
     width: 100%;
     padding: 60px 30px;
     background-color: #FCEAFF;
+    height: 900px; */
+    background-color: #FCEAFF;
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 5%;
+    gap: 65px;
+    min-height: 650px;
 }
 
 .unidade {
@@ -50,7 +57,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
 
 .unidade img {
     width: 100%;
-    height: 350px;
+    height: 560px;
     object-fit: cover;
     display: block;
 }
