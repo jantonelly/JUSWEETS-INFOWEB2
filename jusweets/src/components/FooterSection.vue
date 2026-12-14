@@ -14,20 +14,19 @@ footer{
     background-color: #CC5784;
     color: #FFFCF7;
     padding: 45px 80px;
+    margin-top: 0;
 }
 .conteudo_footer{
-    /* max-width: 1200px; */
+    max-width: 1200px;
     margin: auto;
 }
 h2{
     font-family: Georgia, serif;
     font-size: 30px;
-    /*font-weight: normal;*/
     margin: 0 0 5px;
 }
 p{
     margin: 0;
     font-size: 11px;
-    /* font-weight: normal; */
 }
 </style>
