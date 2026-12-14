@@ -5,23 +5,14 @@ import { RouterView } from 'vue-router'
 </script>
 
 <template>
-  <HeaderSection />
+  <div class="pagina">
+    <HeaderSection />
 
-  <main>
-    <RouterView />
-  </main>
+    <main class="conteudo">
+      <RouterView />
+    </main>
 
-  <FooterSection />
+    <FooterSection />
+  </div>
 </template>
 
-<style>
-.pagina {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-.conteudo {
-  flex: 1;
-}
-</style>
