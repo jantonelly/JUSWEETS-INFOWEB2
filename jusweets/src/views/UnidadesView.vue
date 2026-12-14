@@ -8,7 +8,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     <section class="unidades">
         <div class="unidade">
             <img :src="rosa" alt="">
-            <h2>Ju Sweets Centro - Unidade I</h2>
+            <h2>Ju Sweets Natal Central - Unidade I</h2>
             <p>Rua das Flores, 125 – Centro</p>
         </div>
         <div class="unidade">
