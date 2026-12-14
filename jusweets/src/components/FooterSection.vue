@@ -11,7 +11,7 @@
 <style scoped>
 footer{
     width: 100%;
-    background-color: #CC5784;
+    background-color: #C05D82;
     color: #FFFCF7;
     padding: 45px 80px;
     margin-top: 0;
