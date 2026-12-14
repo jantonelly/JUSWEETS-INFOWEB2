@@ -24,7 +24,7 @@ const promocoes = computed(() => {
 </template>
 <style scoped>
 .promocoes {
-    background-color: #CEF0E9;
+    background-color: #FCEAFF;
     padding: 80px;
     min-height: 100vh;
 }

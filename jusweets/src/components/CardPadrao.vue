@@ -67,8 +67,8 @@ function adicionar() {
     font-weight: 400;
 }
 .botao_adicionar{
-    background-color: #F3B2DE;
-    color: #60354B;
+    background-color: #F9DCE5;
+    color: #562C3B;
     border: none;
     border-radius: 50%;
     width: 32px;
@@ -78,6 +78,6 @@ function adicionar() {
     flex-shrink: 0;
 }
 .botao_adicionar:hover{
-    background-color: #FCEAFF;
+    background-color: white;
 }
 </style>

@@ -55,11 +55,5 @@ const lembrancinhas = computed(() => {
     justify-content: center;
     gap: 35px;
 }
-/* .lembrancinhas {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 35px;
-} */
- /* YAS PFVR LEMBRA DE TESTAR E CORRIGIR ISSO!!! */
+
 </style>

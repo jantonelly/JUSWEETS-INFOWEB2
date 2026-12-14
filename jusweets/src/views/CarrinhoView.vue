@@ -72,7 +72,7 @@ function formatarPreco(valor) {
 .pagina_carrinho{
     width: 100%;
     min-height: 600px;
-    background-color: #FFF0B9;
+    background-color: #FCEAFF;
     padding: 60px 8%;
 }
 .conteudo_carrinho{
@@ -100,7 +100,7 @@ h1{
     display: flex;
     align-items: center;
     gap: 20px;
-    background-color: #F9DCE5;
+    background-color: #FFF0B9;
     padding: 20px;
     border-radius: 16px;
     margin-bottom: 20px;

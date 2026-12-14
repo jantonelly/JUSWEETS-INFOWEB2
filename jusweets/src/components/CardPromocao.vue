@@ -45,7 +45,7 @@ function adicionar(){
     display: flex;
     align-items: center;
     width: 100%;
-    background-color: #FFF0B8;
+    background-color: #CEF0E9;
     border-radius: 28px;
     overflow: hidden;
 }
@@ -60,7 +60,7 @@ function adicionar(){
 .produto_info{
     flex: 1;
     padding: 50px;
-    color: #60354B;
+    color: #562C3B;
 }
 .produto_cabecalho{
     display: flex;
@@ -78,8 +78,8 @@ function adicionar(){
     line-height: 1.6;
 }
 .botao_adicionar{
-    background-color: #F3B2DE;
-    color: #60354B;
+    background-color: #C05D82;
+    color: #562C3B;
     border: none;
     border-radius: 50%;
     width: 42px;
@@ -89,6 +89,6 @@ function adicionar(){
     flex-shrink: 0;
 }
 .botao_adicionar:hover{
-    background-color: #FCEAFF;
+    background-color: white;
 }
 </style>
