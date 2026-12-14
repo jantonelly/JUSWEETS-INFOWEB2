@@ -141,10 +141,6 @@ h1{
     font-size: 18px;
     cursor: pointer;
 }
-.controle_quantidade button:disabled{
-    opacity: 0.4;
-    cursor: not-allowed;
-}
 .remover_produto{
     border: none;
     background: none;

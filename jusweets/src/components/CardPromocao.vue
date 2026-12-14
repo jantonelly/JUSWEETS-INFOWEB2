@@ -52,7 +52,7 @@ function adicionar(){
 
 .card img{
     width: 44%;
-    height: 356px;
+    height: 450px;
     object-fit: cover;
     display: block;
 }
