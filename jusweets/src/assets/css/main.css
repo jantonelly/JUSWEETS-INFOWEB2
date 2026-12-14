@@ -15,7 +15,15 @@ html, body, #app {
     margin: 0;
     padding: 0;
 }
+#app{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
 header {
     width: 100%;
     box-sizing: border-box;
+}
+main{
+    flex: 1;
 }
