@@ -27,16 +27,11 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
 
 <style scoped>
 .unidades {
-    /* display: grid;
-    grid-template-columns: repeat(3, 1fr); */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 45px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
     width: 100%;
-    padding: 100px 40px 140px;
-    box-sizing: border-box;
-    min-height: 90vh;
+    padding: 60px 30px;
     background-color: #FCEAFF;
 }
 
@@ -55,7 +50,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
 
 .unidade img {
     width: 100%;
-    height: 330px;
+    height: 350px;
     object-fit: cover;
     display: block;
 }
