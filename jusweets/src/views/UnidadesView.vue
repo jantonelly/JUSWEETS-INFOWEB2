@@ -34,7 +34,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     padding: 70px 30px;
     gap: 40px;
     min-height: 650px;
-    
+    box-sizing: border-box;
 }
 
 .unidade {
