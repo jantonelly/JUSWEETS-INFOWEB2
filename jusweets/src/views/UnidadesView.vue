@@ -30,7 +30,7 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 60px;
-    width: 80%;
+    width: 100%;
     padding: 60px 30px;
     background-color: #FCEAFF;
 }
@@ -41,7 +41,6 @@ import branca from "../assets/css/Imagens/Unidades/Unidade Branca.jpg"
     overflow: hidden;
     border-radius: 25px;
     background-color: #C05D82;
-    /* transition: transform 0.3s ease, box-shadow 0.3s ease;  */
 }
 
 .unidade:hover {
